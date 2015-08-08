@@ -21,3 +21,7 @@ Need to do:
 1. Support for multiple source directories, so we can specify `-s src -s test`
 2. Make it so that `cljs.test` is included in the `out` directory (maybe always include it when building?)
 3. Add a command to the overall test script to run these tests and fail the tests if something is broken
+
+# Objective-C Unit Tests
+
+Plan: Set up normal Xcode unit tests and hook them into the overall test script.
