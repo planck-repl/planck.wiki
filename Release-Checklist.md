@@ -1,0 +1,5 @@
+- Upgrade version that gets printed for `-h`
+- Make pre-release & tag in GitHub
+- Update Homebrew formula version & hash and submit PR
+- Put released version on planck.fikesfarm.com
+- Announce (slack, ml, twitter)
