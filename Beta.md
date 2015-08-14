@@ -1,5 +1,11 @@
 # Planck 1.5 Beta 1
 
+## Download
+
+Binary: http://planck.fikesfarm.com/releases/1.5-beta-1/planck
+
+## Features List
+
 * Brace highlighting (demo [online](https://youtu.be/6zoLlyu56v0))
 * Improved `require` & `require` macros (`:as` _etc._, error reporting)
 * `file-seq`
