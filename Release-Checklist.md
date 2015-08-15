@@ -1,5 +1,7 @@
 - Upgrade version that gets printed for `-h` and push to GitHub
 - Make pre-release & tag in GitHub
 - Update Homebrew formula version & hash and submit PR
+  - `curl -L https://github.com/mfikes/planck/archive/1.x.tar.gz > file.dat`
+  - `shasum -a 256 file.dat`
 - Put released version on planck.fikesfarm.com
 - Announce (slack, ml, twitter)
