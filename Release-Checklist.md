@@ -10,5 +10,7 @@
   - `shasum -a 256 file.dat`
   - Just change the `url` and `sha256` near the top
   - Commit name is `planck 1.`_x_ and so is PR name
+- Wait for Homebrew PR to be merged
 - Put released version on planck.fikesfarm.com
+- Change pre-release to actual release on GitHub
 - Announce (slack, ml, twitter)
