@@ -9,5 +9,6 @@
   - `curl -L https://github.com/mfikes/planck/archive/1.x.tar.gz > file.dat`
   - `shasum -a 256 file.dat`
   - Just change the `url` and `sha256` near the top
+  - Commit name is `planck 1.`_x_ and so is PR name
 - Put released version on planck.fikesfarm.com
 - Announce (slack, ml, twitter)
