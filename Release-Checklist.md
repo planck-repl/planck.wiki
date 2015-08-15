@@ -1,6 +1,9 @@
 - Upgrade version that gets printed for `-h`
-  - Run and certify related help output test
-  - Push to GitHub
+  - `script/clean`
+  - `script/build`
+  - `script/test`
+  - `script/certify`
+  - Commit and push to GitHub
 - Make pre-release & tag in GitHub
 - Update Homebrew formula version & hash and submit PR
   - `curl -L https://github.com/mfikes/planck/archive/1.x.tar.gz > file.dat`
