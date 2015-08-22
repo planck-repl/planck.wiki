@@ -5,6 +5,7 @@
   - `script/build`
   - `script/test`
 - Then use Homebrew to install copy built from HEAD and to the same (this ensures released version can run its own scripts)
+  - `brew install --HEAD planck`
 - Then use Homebrew to do the install test step
 
 # Releasing
