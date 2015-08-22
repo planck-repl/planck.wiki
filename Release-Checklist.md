@@ -25,6 +25,7 @@
   - Copy the revised formula into `brew edit planck`
   - `brew install planck`
   - `brew test planck`
+  - Do this on each OS
 - Submit PR
 - Wait for Homebrew PR to be merged
 - Put released version on planck.fikesfarm.com
