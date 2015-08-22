@@ -13,9 +13,7 @@
 # Releasing
 
 - Upgrade version that gets printed for `-h`
-  - `script/clean`
-  - `script/build`
-  - `script/test`
+  - `script/clean && script/build && script/test`
   - `script/certify`
   - Commit and push to GitHub
 - Make pre-release & tag in GitHub
