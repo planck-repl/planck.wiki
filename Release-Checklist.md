@@ -11,9 +11,9 @@
 
 # Releasing
 
-- Upgrade version that gets printed for `-h`
+- Update version that gets printed for `-h`
+  - Also update it in `int-test/script/int-tests`
   - `script/clean && script/build && script/test`
-  - `script/certify`
   - Commit and push to GitHub
 - Make pre-release & tag in GitHub
 - Update Homebrew formula version & hash
