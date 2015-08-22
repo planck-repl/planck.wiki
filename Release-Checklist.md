@@ -23,6 +23,8 @@
   - Commit name is `planck 1.`_x_ and so is PR name
 - Then use Homebrew to do the install test step
   - Copy the revised formula into `brew edit planck`
+  - `brew install planck`
+  - `brew test planck`
 - Submit PR
 - Wait for Homebrew PR to be merged
 - Put released version on planck.fikesfarm.com
