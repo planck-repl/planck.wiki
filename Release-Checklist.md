@@ -4,12 +4,6 @@
   - `git clone https://github.com/mfikes/planck`
   - `cd planck`
   - `script/clean && script/build && script/test`
-- Then use Homebrew to install copy built from HEAD and to the same (this ensures released version can run its own scripts)
-  - `brew remove planck`
-  - `brew install --HEAD planck`
-  - `script/clean && script/build && script/test`
-  - `brew remove planck`
-  - `brew install planck`
 
 # Releasing
 
