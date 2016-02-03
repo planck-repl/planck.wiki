@@ -1,3 +1,3 @@
 Planck is half Objective-C and half ClojureScript.
 
-For changes to the ClojureScript, one easy way to develop Planck is to develop using Planck itself. You can launch Planck and, within Planck revise, function definitions for the namespaces it uses.
+For changes to the ClojureScript, one easy way to develop Planck is to develop using Planck itself. You can launch Planck and, within Planck, revise function definitions for the namespaces it uses. It is not currently possible to dynamically load the Planck REPL source (via `(require 'planck.repl :reload)`), but you can redefine individual functions.
