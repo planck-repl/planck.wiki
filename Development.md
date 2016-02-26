@@ -10,9 +10,12 @@ For changes to the Objective-C, you can `open planck.xcodeproj` and if you launc
 
 ## Tests
 
-Planck has unit tests (using `cljs.test`) that can be run relatively quickly via `script/unit-test`. You can update tests and reload test namespaces dynamically.
+Planck has unit tests (using `cljs.test`) that can be run relatively quickly via `script/test`. You can update tests and reload test namespaces dynamically.
 
-Planck's entire set of tests is executed via `script/test`.
+Planck's integration tests (which involve running the built Planck binary) can be run via `script/test-int`. A lot of the integration tests are in a very simple shell script `int-test/script/gen-actual` which produces output. Once the output is what you'd like, you can run `script/certify` to copy the expected output into the code tree. These tests are getting a bit slow as they start up the Planck binary over and over again, so creating tests as unit tests is preferable when possible.
 
-A lot of the integration tests are in a very simple shell script `int-test/script/gen-actual` which produces output. Once the output is what you'd like, you can run `script/certify` to copy the expected output into the code tree. These tests are getting a bit slow as they start up the Planck binary over and over again, so creating tests as unit tests is preferable when possible.
+Planck can run the ClojureScript compiler's `cljs.core` namespace tests (`cljs.core-test`) by using `script/test-core`.
+
+Planck's entire set of tests is executed via `script/test-all`. (This is done in CircleCI.)
+
 
