@@ -1,1 +1,1 @@
-Welcome to the planck wiki!
+The Planck home page: http://planck-repl.org
