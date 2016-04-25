@@ -3,7 +3,7 @@
 - On each OS
   - `git clone https://github.com/mfikes/planck`
   - `cd planck`
-  - `script/clean && script/build && script/test`
+  - `script/clean && script/build && script/test-all`
 
 # Releasing
 
