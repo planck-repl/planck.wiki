@@ -7,6 +7,7 @@ The simplest (but slowest) way to develop is to make a change to the source, and
 For changes to the ClojureScript, one faster way to develop Planck is to develop using Planck itself. You can run `build/Release/planck` and, within Planck, revise function definitions for the namespaces it uses. It is not currently possible to dynamically load the Planck namespaces (via, for example, `(require 'planck.repl :reload)` after having specified `-c planck-cljs/src`), but you can redefine individual functions if you use `in-ns` to go into a namespace and then copy revisions to functions directly into the REPL.
 
 **IDE**: Things are set up to develop Planck ClojureScript changes with an IDE:
+
 1. Build the planck binary `build/Release/planck`
 2. Launch the binary in Socket REPL mode via `script/run`
 3. In your IDE, work in the `planck-cljs` directory where the `project.clj` file exists. Start a REPL and then issue `(connect)` to use [Tubular](https://github.com/mfikes/tubular) to connect to the running instance of Planck. (If using Cursive, set up a REPL with "Use clojure.main in normal JVM process".)
