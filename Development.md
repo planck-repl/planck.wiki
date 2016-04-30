@@ -10,8 +10,9 @@ For changes to the ClojureScript, one faster way to develop Planck is to develop
 
 1. Build the planck binary using `script/build`
 2. Launch the binary in Socket REPL mode via `script/run`
-3. In your IDE, work in the `planck-cljs` directory where the `project.clj` file exists. Start a REPL and then issue `(connect)` to use [Tubular](https://github.com/mfikes/tubular) to connect to the running instance of Planck. (If using Cursive, set up a REPL with "Use clojure.main in normal JVM process".)
+3. In your IDE, work in the `planck-cljs` directory where the `project.clj` file exists. Start a REPL and then issue `(connect)` to use [Tubular](https://github.com/mfikes/tubular) to connect to the running instance of Planck. (If using Cursive, set up a REPL with "Use clojure.main in normal JVM process", and after connecting, be sure to flip the REPL type from clj to cljs.)
 4. Make changes to Planck's ClojureScript code and load them into the running instance of Planck.
+5. The "test" source dir is also included, so you can require test namespaces and run tests.
 
 For changes to the Objective-C, you can `open planck.xcodeproj` and if you launch the project, the REPL will be live in the output window. The output window doesn't support the terminal control needed for VT100 sequences, so it is put into "dumb terminal" mode. Developing this way lets you set breakpoints on Objective-C code.
 
@@ -24,4 +25,3 @@ Planck's integration tests (which involve running the built Planck binary) can b
 Planck can run the ClojureScript compiler's `cljs.core` namespace tests (`cljs.core-test`) by using `script/test-core`.
 
 Planck's entire set of tests is executed via `script/test-all`. (This is done in CircleCI.)
-
