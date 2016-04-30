@@ -8,7 +8,7 @@ For changes to the ClojureScript, one faster way to develop Planck is to develop
 
 **IDE**: Things are set up to develop Planck ClojureScript changes with an IDE:
 
-1. Build the planck binary `build/Release/planck`
+1. Build the planck binary using `script/build`
 2. Launch the binary in Socket REPL mode via `script/run`
 3. In your IDE, work in the `planck-cljs` directory where the `project.clj` file exists. Start a REPL and then issue `(connect)` to use [Tubular](https://github.com/mfikes/tubular) to connect to the running instance of Planck. (If using Cursive, set up a REPL with "Use clojure.main in normal JVM process".)
 4. Make changes to Planck's ClojureScript code and load them into the running instance of Planck.
