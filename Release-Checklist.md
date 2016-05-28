@@ -9,7 +9,6 @@
 
 - Update site (Setup and REPL pages) to reflect released version.
 - Update version that gets printed for `-h`
-  - Also update it in `int-test/script/int-tests`
   - `script/clean && script/build && script/test`
   - Commit and push to GitHub
 - Make pre-release & tag in GitHub
