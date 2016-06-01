@@ -9,7 +9,7 @@
 
 - Update site (Setup and REPL pages) to reflect released version.
 - Update version that gets printed for `-h`
-  - `script/clean && script/build && script/test`
+  - `script/clean && script/build && script/test-all`
   - Commit and push to GitHub
 - Make pre-release & tag in GitHub
 - Update Homebrew formula version & hash in `Formula/planck.rb`
