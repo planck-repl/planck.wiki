@@ -2,6 +2,8 @@ Notes on building JavaScriptCore
 
 # Linux
 
+> Update: See this instead of the below: https://constellation.github.io/blog/2016/05/02/how-to-build-javascriptcore-on-your-machine/
+
 Set up Ubuntu 14.04.03 server (under Parallels).
 
 Get the code.
