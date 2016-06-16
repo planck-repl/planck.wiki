@@ -2,6 +2,7 @@ To identify things that need to be done in the Planck C port below is a high-lev
 
 Also, if you discover a feature that is in the Objective-C version of Planck and is not yet on this list, feel free to add to the list.
 
+* Port ability to quit with `:cljs/quit`, `exit`, _etc._
 * Start up ClojureScript engine in background thread
 * Port ability to enter multi-line forms
 * Port the cursor hopping that happens when you hit closing `)`, `]`, _etc._
