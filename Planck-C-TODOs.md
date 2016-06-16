@@ -1,6 +1,8 @@
-To identify things that need to be done in the Planck C port below is a high-level list. If you'd like to address an item, feel free to pick one and add your name to it (that way we don't have multiple people addressing the same things).
+To identify things that need to be done in the Planck C port below is a high-level list. If you'd like to address an item, feel free to pick one and add your name/id to it (that way we don't have multiple people addressing the same things).
 
 Also, if you discover a feature that is in the Objective-C version of Planck and is not yet on this list, feel free to add to the list.
 
 * Start up ClojureScript engine in background thread
 * Port over Socket REPL capability
+* Support for tab completions (heyLu)
+* Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
