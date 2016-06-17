@@ -10,7 +10,7 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 * Port the cursor hopping that happens when you hit closing `)`, `]`, _etc._ (@heyLu)
 * Port over Socket REPL capability
 * Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
-* Port `planck.shell` capability (@johanatan)
+* Port `planck.shell` capability 
 * Suppress verbose print output during startup. [Issue](https://github.com/mfikes/planck/issues/316)
 
 ## Done
