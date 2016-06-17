@@ -4,10 +4,10 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 
 ## TODO
 
-* Port ability to quit with `:cljs/quit`, `exit`, _etc._
+* Port ability to quit with `:cljs/quit`, `exit`, _etc._ (@heyLu)
 * Support `planck.core/exit`, process exit code
 * Port ability to enter multi-line forms (@heyLu)
-* Port the cursor hopping that happens when you hit closing `)`, `]`, _etc._
+* Port the cursor hopping that happens when you hit closing `)`, `]`, _etc._ (@heyLu)
 * Port over Socket REPL capability
 * Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
 * Port `planck.shell` capability
