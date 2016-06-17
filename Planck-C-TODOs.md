@@ -6,8 +6,7 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 
 * Port ability to quit with `:cljs/quit`, `exit`, _etc._
 * Support `planck.core/exit`, process exit code
-* Start up ClojureScript engine in background thread (@heyLu)
-* Port ability to enter multi-line forms
+* Port ability to enter multi-line forms (@heyLu)
 * Port the cursor hopping that happens when you hit closing `)`, `]`, _etc._
 * Port over Socket REPL capability
 * Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
@@ -15,6 +14,7 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 
 ## Done
 
+* Start up ClojureScript engine in background thread (@heyLu, #314)
 * Support for `planck.http` via libcurl (@heyLu, #311)
 * Support for tab completions (@heyLu, #308)
 * Track current namespace (@heyLu, #307)
