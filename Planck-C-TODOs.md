@@ -10,6 +10,7 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 * Port support for `setTimeout`
 * Implement `PLANCK_FILE_*_STREAM_*` primitives (@mfikes)
 * Implement `PLANCK_DELETE`
+* Implement `PLANCK_READ_PASSWORD`
 
 ## Done
 
