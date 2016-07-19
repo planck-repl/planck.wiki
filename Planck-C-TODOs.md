@@ -8,10 +8,10 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 * Port over Socket REPL capability
 * Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
 * Port support for `setTimeout`
-* Implement `PLANCK_READ_PASSWORD`
 
 ## Done
 
+* Implement `PLANCK_READ_PASSWORD` (@mfikes)
 * Port native theme support (@mfikes)
 * Implement `PLANCK_LIST_FILES` (@mfikes)
 * Implement `PLANCK_DELETE` (@mfikes)
