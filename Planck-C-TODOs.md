@@ -8,7 +8,6 @@ Also, if you discover a feature that is in the Objective-C version of Planck and
 * Port over Socket REPL capability (@mfikes)
 * Port over [keymap configuration](https://github.com/mfikes/planck/commit/c8f6eaad8e873ade136bf840d6b4e7b0ac64d256#diff-54b4c23ca8325db620af177c269ec40cR697)
 * Add platform-dependent timers implementations to `timers.c`
-* Detect pasting and behave like Planck Obj-C
 
 ## Done
 
