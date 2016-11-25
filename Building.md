@@ -5,7 +5,7 @@ This page list notes for building on various target operating systems. Please fe
 Ensure that the following build tools are available.
 
 - `javac`, `maven`, `lein`
-- `clang`, `make`, `cmake`, `xxd`
+- `clang`, `make`, `cmake`, `pkg-config`, `xxd`
 
 # Dependencies
 
@@ -26,13 +26,13 @@ sudo yum install webkitgtk3-devel libzip-devel libcurl-devel
 ## Debian 8 
 
 ```
-sudo apt-get install pkg-config javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
 ## macOS
 
 ```
-brew install pkg-config libzip icu4c
+brew install libzip icu4c
 ```
 
 ## Ubuntu 14.04
