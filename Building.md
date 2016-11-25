@@ -35,7 +35,7 @@ sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gn
 brew install libzip icu4c
 ```
 
-## NixOS
+## NixOS 16.09
 
 (WIP) `CURL` is not being found by `cmake`
 ```
