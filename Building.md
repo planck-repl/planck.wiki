@@ -5,7 +5,7 @@ This page list notes for building on various target operating systems. Please fe
 Ensure that the following build tools are available.
 
 - Java, `maven`, `lein`
-- `clang`, `cmake`.
+- `clang`, `make`, `xxd`
 
 # Dependencies
 
@@ -20,7 +20,7 @@ pacman -S webkitgtk libzip zlib
 ## Centos 7
 
 ```
-sudo yum install webkitgtk3-devel libzip-devel libcurl-devel vim-common
+sudo yum install webkitgtk3-devel libzip-devel libcurl-devel
 ```
 
 ## Debian 8 
