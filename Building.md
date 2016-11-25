@@ -35,6 +35,13 @@ sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gn
 brew install libzip icu4c
 ```
 
+## NixOS
+
+(WIP) 
+```
+nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.curl
+```
+
 ## Ubuntu 14.04
 
 ```
