@@ -38,7 +38,7 @@ brew install libzip icu4c
 ## NixOS 16.09
 
 ```
-nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.zlib
+nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.curl nixos.zlib
 ```
 
 ## Ubuntu 14.04
