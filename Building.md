@@ -18,9 +18,8 @@ pacman -S webkitgtk libzip zlib
 
 ## Centos 7
 
-(TODO... sorting this one out.)
 ```
-sudo yum install webkitgtk3-devel libzip-devel vim-common
+sudo yum install webkitgtk3-devel libzip-devel libcurl-devel vim-common
 ```
 
 ## Debian 8 
