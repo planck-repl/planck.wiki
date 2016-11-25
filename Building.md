@@ -1,8 +1,27 @@
+This page list notes for building on various target operating systems. Please feel free to add notes for any new operating system you have built Planck on.
+
 # Build Tooling
+
+Ensure that the following build tools are available.
 
 Java, `clang`, `cmake`.
 
 # Dependencies
+
+Add the needed libraries.
+
+## Arch
+
+```
+pacman -S webkitgtk lib zip zlib
+
+```
+
+## Debian 8: 
+
+```
+sudo apt-get install pkg-config javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+```
 
 ## macOS
 
@@ -20,17 +39,4 @@ sudo apt-get install javascriptcoregtk-3.0 libglib2.0-dev libzip-dev libcurl4-gn
 
 ```
 sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
-```
-
-## Arch
-
-```
-pacman -S webkitgtk lib zip zlib
-
-```
-
-## Debian 8: 
-
-```
-sudo apt-get install pkg-config javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
