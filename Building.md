@@ -16,7 +16,14 @@ Add the needed libraries.
 pacman -S webkitgtk lib zip zlib
 ```
 
-## Debian 8: 
+## Centos 7
+
+(TODO... sorting this one out.)
+```
+sudo yum install webkitgtk3-devel libzip-devel vim-common
+```
+
+## Debian 8 
 
 ```
 sudo apt-get install pkg-config javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
