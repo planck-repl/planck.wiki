@@ -37,7 +37,7 @@ brew install libzip icu4c
 
 ## NixOS 16.09
 
-(WIP) `CURL` is not being found by `cmake`
+(WIP) `zlib` headers are not being found
 ```
 nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.zlib
 ```
