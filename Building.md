@@ -32,7 +32,7 @@ sudo apt-get install pkg-config javascriptcoregtk-4.0 libglib2.0-dev libzip-dev 
 ## macOS
 
 ```
-brew install pkg-config lib zip icu4c
+brew install pkg-config libzip icu4c
 ```
 
 ## Ubuntu 14.04
