@@ -39,7 +39,7 @@ brew install libzip icu4c
 
 (WIP) `CURL` is not being found by `cmake`
 ```
-nix-env -iA nixos.glib nixos.pcre nixos.libzip nixos.icu
+nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu
 ```
 
 ## Ubuntu 14.04
