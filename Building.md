@@ -37,7 +37,7 @@ brew install libzip icu4c
 
 ## NixOS
 
-(WIP) 
+(WIP) Not sure if `webkitgtk` needed, and `CURL` is not being found by `cmake`
 ```
 nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.curl
 ```
