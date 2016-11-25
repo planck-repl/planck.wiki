@@ -14,7 +14,6 @@ Add the needed libraries.
 
 ```
 pacman -S webkitgtk lib zip zlib
-
 ```
 
 ## Debian 8: 
