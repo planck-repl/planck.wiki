@@ -4,7 +4,8 @@ This page list notes for building on various target operating systems. Please fe
 
 Ensure that the following build tools are available.
 
-Java, `clang`, `cmake`.
+- Java, `maven`, `lein`
+- `clang`, `cmake`.
 
 # Dependencies
 
