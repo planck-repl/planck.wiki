@@ -35,6 +35,8 @@ sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gn
 brew install libzip icu4c
 ```
 
+> Note: If you get an error regarding an inability to find the package `zlib`, ensure that you have the latest `pkg-config` installed.
+
 ## NixOS 16.09
 
 ```
