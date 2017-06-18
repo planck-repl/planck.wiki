@@ -29,6 +29,12 @@ sudo yum install webkitgtk3-devel libzip-devel libcurl-devel
 sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
+## Debian 9 
+
+```
+sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+```
+
 ## macOS
 
 ```
