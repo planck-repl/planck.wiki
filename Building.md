@@ -5,7 +5,7 @@ This page list notes for building on various target operating systems. Please fe
 Ensure that the following build tools are available.
 
 - `javac`,  `lein`
-- `gcc` or `clang`, `make`, `cmake`, `pkg-config`, `xxd`
+- `gcc` or `clang`, `make`, `cmake`, `pkg-config`, `xxd`, `unzip`
 
 # Dependencies
 
@@ -58,5 +58,5 @@ sudo apt-get install javascriptcoregtk-3.0 libglib2.0-dev libzip-dev libcurl4-gn
 ## Ubuntu 16.04
 
 ```
-sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev unzip
 ```
