@@ -4,7 +4,7 @@ This page list notes for building on various target operating systems. Please fe
 
 Ensure that the following build tools are available.
 
-- `javac` (Java 8 or later),  `lein`
+- `javac` (Java 8 or later),  [`clojure`](https://clojure.org/guides/getting_started)
 - `gcc` or `clang`, `make`, `cmake`, `pkg-config`, `xxd`, `unzip`
 
 # Dependencies
