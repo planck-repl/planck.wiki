@@ -1,4 +1,4 @@
-### Notes on how to build Planck against a custom build of JavaScriptCore
+### Notes on how to build Planck against a local build of JavaScriptCore
 
 ```
 git clone https://github.com/WebKit/webkit
