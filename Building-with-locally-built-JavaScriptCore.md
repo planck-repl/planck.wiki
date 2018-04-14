@@ -7,5 +7,13 @@ Tools/Scripts/build-webkit --jsc-only --debug
 ```
 
 ```
-CMAKE_INCLUDE_PATH=/Users/mfikes/Desktop/webkit/WebKitBuild/Debug/DerivedSources/ForwardingHeaders CMAKE_FRAMEWORK_PATH=/Users/mfikes/Desktop/webkit/WebKitBuild/Debug/lib script/build --fast
+export DYLD_FRAMEWORK_PATH=/Users/mfikes/Desktop/webkit/WebKitBuild/Debug/lib
+```
+
+```
+planck
+```
+
+```
+CMAKE_FRAMEWORK_PATH=/Users/mfikes/Desktop/webkit/WebKitBuild/Debug/lib script/build --fast
 ```
