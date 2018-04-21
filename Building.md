@@ -14,7 +14,7 @@ Add the needed libraries.
 ## Arch
 
 ```
-sudo pacman -S webkitgtk libzip zlib
+sudo pacman -S webkit2gtk libzip zlib
 ```
 
 ## Centos 7
