@@ -5,8 +5,8 @@ This page list notes for building on various target operating systems. Please fe
 Ensure that the following build tools are available.
 
 - `javac` (Java 8 or later),  [`clojure`](https://clojure.org/guides/getting_started) 1.9 and above
-- `gcc` or `clang`, `make`, `cmake`, `pkg-config`, `xxd`, `unzip`
-
+- `gcc` or `clang`, `make`, `cmake`, `pkg-config`, `unzip`
+- `xxd` or `xxdi.pl` (if using `xxdi.pl`, set `XXDI=xxdi.pl` before running build script)
 # Dependencies
 
 Add the needed libraries.
