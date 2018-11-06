@@ -26,13 +26,13 @@ sudo yum install webkitgtk3-devel libzip-devel libcurl-devel
 ## Debian 8 
 
 ```
-sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+sudo apt-get install libjavascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
 ## Debian 9 
 
 ```
-sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+sudo apt-get install libjavascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
 ## macOS
@@ -52,11 +52,11 @@ nix-env -iA nixos.webkitgtk nixos.glib nixos.pcre nixos.libzip nixos.icu nixos.c
 ## Ubuntu 14.04
 
 ```
-sudo apt-get install javascriptcoregtk-3.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
+sudo apt-get install libjavascriptcoregtk-3.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
 ## Ubuntu 16.04
 
 ```
-sudo apt-get install javascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev unzip
+sudo apt-get install libjavascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev unzip
 ```
