@@ -1,3 +1,10 @@
+# Preparing for Release
+
+- Update version in `planck-c/globals.h`
+- Update date (and potentially copyright date) in `planck-man/planck.1`
+- Update `CHANGELOG.md`
+- Update `README.md` with any changes pertinent to the release (new fn links, etc.)
+
 # Releasing
 
 - Make pre-release & tag in GitHub
