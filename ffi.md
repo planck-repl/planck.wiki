@@ -20,6 +20,8 @@ Compile it to a `.so`:
 cc -fPIC -shared -o libnative.so native.c
 ```
 
+Calling into this `.so`:
+
 ```
 $ planck-c/build/planck
 ClojureScript 1.10.520
