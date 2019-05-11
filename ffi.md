@@ -4,7 +4,7 @@ Check out the `ffi` branch.
 
 `script/build --fast`
 
-Make `native.c`
+Make `native.c` somewhere on your filesystem:
 
 ```c
 #include <math.h>
@@ -12,4 +12,10 @@ Make `native.c`
 double funky(double x) {
 	return sinh(1.0 / tgamma(x));
 }
+```
+
+Compile it:
+
+```bash
+cc -fPIC -shared -o libnative.so native.c
 ```
