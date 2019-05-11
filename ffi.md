@@ -55,3 +55,5 @@ Closing the library when done:
 cljs.user=> (js/PLANCK_DLCLOSE libnative)
 nil
 ```
+
+All of the marshaling code is in [ffi.c](https://github.com/planck-repl/planck/blob/ffi/planck-c/ffi.c). But if you look at the current code, you can see that it is really limited to working with a single double input and single double output. Parts of the conditional marshaling code are in place, but are not driven completely by the arguments to `js/PLANCK_NATIVE_CALL`.
