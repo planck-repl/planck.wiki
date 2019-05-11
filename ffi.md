@@ -35,6 +35,8 @@ cljs.user=> (js/PLANCK_NATIVE_CALL funky-sym 3 #js [3] #js [3.2])
 
 Above, `3` is `FFI_TYPE_DOUBLE`, and the arguments to `js/PLANCK_NATIVE_CALL` are essentially saying that `funky` is a function that returns a double, takes a single argument of type double, (essentially telling Planck's native code how to marshal the call when using `libffi`), and we are making the call passing a double parameter `3.2`.
 
+All of the marshaling code is in [ffi.c](https://github.com/planck-repl/planck/blob/ffi/planck-c/ffi.c). But if you look at the current code, you can see that it is really limited to working with a single double input and single double output. Parts of the conditional marshaling code are in place, but are not driven completely by the arguments to `js/PLANCK_NATIVE_CALL`.
+
 Messing around generating a more idiomatic ClojureScript function using the `js/PLANCK_*` primitives:
 
 ```
@@ -55,5 +57,3 @@ Closing the library when done:
 cljs.user=> (js/PLANCK_DLCLOSE libnative)
 nil
 ```
-
-All of the marshaling code is in [ffi.c](https://github.com/planck-repl/planck/blob/ffi/planck-c/ffi.c). But if you look at the current code, you can see that it is really limited to working with a single double input and single double output. Parts of the conditional marshaling code are in place, but are not driven completely by the arguments to `js/PLANCK_NATIVE_CALL`.
