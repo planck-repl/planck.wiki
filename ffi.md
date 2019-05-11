@@ -14,7 +14,7 @@ double funky(double x) {
 }
 ```
 
-Compile it:
+Compile it to a `.so`:
 
 ```bash
 cc -fPIC -shared -o libnative.so native.c
