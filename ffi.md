@@ -10,7 +10,7 @@ Make `native.c` somewhere on your filesystem:
 #include <math.h>
 
 double funky(double x) {
-	return sinh(1.0 / tgamma(x));
+    return sinh(1.0 / tgamma(x));
 }
 ```
 
