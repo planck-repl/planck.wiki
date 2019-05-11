@@ -27,7 +27,7 @@ $ planck-c/build/planck
 ClojureScript 1.10.520
 cljs.user=> (def libnative (js/PLANCK_DLOPEN "/Users/mfikes/Desktop/libnative.so"))
 #'cljs.user/libnative
-cljs.user=> (def funky (js/PLANCK_DLSYM libnative "funky"))
+cljs.user=> (def funky-sym (js/PLANCK_DLSYM libnative "funky"))
 #'cljs.user/funky
 cljs.user=> (js/PLANCK_NATIVE_CALL funky 3 #js [3] #js [3.2])
 0.42434936931066086
