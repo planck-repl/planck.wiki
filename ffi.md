@@ -33,6 +33,8 @@ cljs.user=> (js/PLANCK_NATIVE_CALL funky 3 #js [3] #js [3.2])
 0.42434936931066086
 ```
 
+Above, `3` is `FFI_TYPE_DOUBLE`, and the arguments to `js/PLANCK_NATIVE_CALL` are essentially saying that `funky` is a function that returns a double, takes a single argument of type double, and we are making the call passing a double parameter `3.2`.
+
 Messing around generating a function using the `js/PLANCK_*` primitives:
 
 ```
