@@ -31,6 +31,25 @@ cljs.user=> (def funky (js/PLANCK_DLSYM libnative "funky"))
 #'cljs.user/funky
 cljs.user=> (js/PLANCK_NATIVE_CALL funky 3 #js [3] #js [3.2])
 0.42434936931066086
+```
+
+Messing around generating a function using the `js/PLANCK_*` primitives:
+
+```
+cljs.user=> (defn make-fn [sym ret-type arg-types]
+       #_=>   (fn [& args]
+       #_=>     (js/PLANCK_NATIVE_CALL sym ret-type arg-types (into-array args))))
+#'cljs.user/make-fn
+cljs.user=> (def funky (make-fn (js/PLANCK_DLSYM libnative "funky") 3 #js [3]))
+#'cljs.user/funky
+cljs.user=> (funky 3.2)
+0.42434936931066086
+```
+
+
+Closing the library when done:
+
+```
 cljs.user=> (js/PLANCK_DLCLOSE libnative)
 nil
 ```
