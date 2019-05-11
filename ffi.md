@@ -20,7 +20,7 @@ Compile it to a `.so`:
 cc -fPIC -shared -o libnative.so native.c
 ```
 
-Calling into this `.so`:
+Calling into this `.so` (note the full path to the `.so` is passed below):
 
 ```
 $ planck-c/build/planck
