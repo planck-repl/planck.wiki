@@ -29,7 +29,7 @@ cljs.user=> (def libnative (js/PLANCK_DLOPEN "/Users/mfikes/Desktop/libnative.so
 #'cljs.user/libnative
 cljs.user=> (def funky-sym (js/PLANCK_DLSYM libnative "funky"))
 #'cljs.user/funky
-cljs.user=> (js/PLANCK_NATIVE_CALL funky 3 #js [3] #js [3.2])
+cljs.user=> (js/PLANCK_NATIVE_CALL funky-sym 3 #js [3] #js [3.2])
 0.42434936931066086
 ```
 
@@ -42,7 +42,7 @@ cljs.user=> (defn make-fn [sym ret-type arg-types]
        #_=>   (fn [& args]
        #_=>     (js/PLANCK_NATIVE_CALL sym ret-type arg-types (into-array args))))
 #'cljs.user/make-fn
-cljs.user=> (def funky (make-fn (js/PLANCK_DLSYM libnative "funky") 3 #js [3]))
+cljs.user=> (def funky (make-fn funky-sym 3 #js [3]))
 #'cljs.user/funky
 cljs.user=> (funky 3.2)
 0.42434936931066086
