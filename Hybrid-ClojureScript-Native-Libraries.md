@@ -2,7 +2,7 @@
 
 A new ability to author and consume "hybrid" ClojureScript libraries which include native code is introduced, further extending ClojureScript's reach and utility.
 
-Facilities and conventions are introduced, allowing library authors to bind ClojureScript library code to embedded native code. Multi-architecture support exists, and native code can make use of external native shared libraries and / or host dependencies.
+Facilities and conventions are introduced, allowing library authors to bind ClojureScript library code to native code embedded in the same library. Multi-architecture support exists, and native code can make use of external native shared libraries and / or host dependencies.
 
 Low-overhead FFI marshaling mechanisms are employed, intentionally catering to high-performance use cases.
 
