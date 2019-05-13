@@ -1,6 +1,4 @@
-# Hybrid ClojureScript-Native Libraries
-
-## Vision
+# Vision
 
 A new ability to author and consume "hybrid" ClojureScript libraries which include native code is introduced, further extending ClojureScript's reach and utility.
 
@@ -10,7 +8,7 @@ Low-overhead FFI marshaling mechanisms are employed, intentionally catering to h
 
 Library consumers make use of hybrid libraries using the same mechanisms used to consume regular pure ClojureScript libraries.
 
-## Strategy
+# Strategy
 
 - Explore and implement this vision using Planck / JavaScriptCore, binding ClojureScript to embedded C library code, using Planck's notion of classpath, `io/resource` infrastructure, _etc._
 
@@ -22,14 +20,14 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 
 - Lean towards trying to keep specs / mechanisms not Planck-specific and not JavaScriptCore-specific where possible (especially with the names used), with the idea that there could conceivably be other implementations (Replete macOS, others), but break this notion where needed to make progress.
 
-## Prior Art
+# Prior Art
 
 - Native Clojure deps: https://github.com/swannodette/native-deps
 - Shared Structs: https://github.com/mafintosh/shared-structs
 - Planck FFI experimental branch: https://github.com/planck-repl/planck/tree/ffi
 
 
-## Open Questions
+# Open Questions
 
 - Assuming embedded native shared object code is simply "on the classpath", it seems that standard OS mechanisms can be used to load that code if on disk, but what if it is embedded as a resource in a JAR. Do we simply copy it out to disk and then load.
 
