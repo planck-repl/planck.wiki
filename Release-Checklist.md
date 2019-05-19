@@ -20,4 +20,6 @@
 - Update the top-level `project.clj` with the release version number.
 - Check that the dependencies listed in `project.clj` are up-to-date.
 - Confirm that `doc/cljdoc.edn` is accuarate
+- In local tree, manually comment out the `(:require ...)` spec in the `planck.bundle` ns. (It has a foreign lib synthetic namespace that cannot be found by Codox in CljDoc.)
+- In the local tree, comment out `(extend-protocol s/Specize ...` in the `planck.repl` ns. (It uses `fn-sym` which is only in a newer version of ClojureScript than used by CljDoc when analyzing.)
 - `lein deploy clojars`
