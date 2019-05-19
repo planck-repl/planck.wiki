@@ -14,3 +14,9 @@
   - Just change the `url` and `sha256` near the top
   - Commit name is `planck 2.`_x_.`0` and so is PR name
 - Submit PR
+
+# CljDoc
+
+- Update the top-level `project.clj` with the release version number.
+- Confirm that `doc/cljdoc.edn` is accuarate
+- `lein deploy clojars`
