@@ -18,5 +18,6 @@
 # CljDoc
 
 - Update the top-level `project.clj` with the release version number.
+- Check that the dependencies listed in `project.clj` are up-to-date.
 - Confirm that `doc/cljdoc.edn` is accuarate
 - `lein deploy clojars`
