@@ -15,7 +15,7 @@
   - Commit name is `planck 2.`_x_.`0` and so is PR name
 - Submit PR
 
-# CljDoc
+# cljdoc
 
 - Update the top-level `project.clj` with the release version number.
 - Check that the dependencies listed in `project.clj` are up-to-date.
