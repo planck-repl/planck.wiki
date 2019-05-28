@@ -65,9 +65,10 @@ you can just fire up `plk` and support for Git deps and foreign libs will set up
 
 While the above shows using typed arrays to pass a struct, more needs to be done to achieve the overall vision:
 
-- Create a Clojure-oriented way of expressing structs (as opposed to C source strings). Perhaps data-driven, so that the base struct specification is edn. 
+- Create a Clojure-oriented way of specifying structs (as opposed to C source strings). Perhaps data-driven, so that the base struct specification is edn. 
   - It might also be interesting to explore `s/cat` as a way to specify structs, generating edn from it.
   - It would be interesting to have a C struct parser that can generate the edn.
 - Build FFI mechanism into Planck so that from JavaScript, you can call a function with a mixture of primitive and struct arguments, with Planck performing the typed byte array array pointer casts for those arguments that are not primitives.
+- Perhaps create a Clojure-oriented way of instantiating structs.
   - This FFI mechanism is arguably independent of the typed array encoding mechanism. (Library authors could conceivably just use the shared structs library as was done above to effect that encoding.)
 - Build shared object loading code into Planck so that it can load shared object code embedded in a library (essentially loading it from "classpath")
