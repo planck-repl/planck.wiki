@@ -54,9 +54,8 @@ then with this `deps.edn`
 ```clojure
 {:deps {github-planck-repl/liquid-xtal
         {:git/url "https://github.com/planck-repl/liquid-xtal"
-         :sha "ad99c9738ad680a8ec53c9ac99f6ec6142fbc731"}}}
+         :sha "8ef3fc82c805cab22d60b5210d8535aee43a7949"}}}
 ```
 
 you can just fire up `plk` and Planck's support for Git deps, and foreign libs will set up everything and you can then just `(require 'liquid-xtal.core)` and it will exercise the code path above.
-
 
