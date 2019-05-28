@@ -1,4 +1,4 @@
-TL;DR:
+# What?
 
 With C code like:
 
@@ -34,3 +34,29 @@ foo->someChar: C
 foo->someInt: 87
 nil
 ```
+
+# How?
+
+First, build Planck using this branch: https://github.com/planck-repl/planck/tree/shared-structs
+
+This simply adds a new `js/PLANCK_TEST_SHARED_STRUCTS` primitive that does a reinterpret cast on the bytes in an array buffer to the test struct, and prints out its values.
+
+Then use the [shared structs](https://github.com/mafintosh/shared-structs) library to drive it. To make this easy, it is set up as a Webpack-based foreign lib in the `liquid-xtal` project in this branch: https://github.com/planck-repl/liquid-xtal/tree/shared-structs-foreign-lib
+
+If the built version of the `planck` binary is on your path, via
+
+```
+export PATH=/Users/mfikes/Projects/planck/planck-c/build:$PATH
+```
+
+then with this `deps.edn`
+
+```clojure
+{:deps {github-planck-repl/liquid-xtal
+        {:git/url "https://github.com/planck-repl/liquid-xtal"
+         :sha "ad99c9738ad680a8ec53c9ac99f6ec6142fbc731"}}}
+```
+
+you can just fire up `plk` and Planck's support for Git deps, and foreign libs will set up everything and you can then just `(require 'liquid-xtal.core)` and it will exercise the code path above.
+
+
