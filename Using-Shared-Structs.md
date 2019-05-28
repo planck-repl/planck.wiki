@@ -39,7 +39,7 @@ nil
 
 First, build Planck using this branch: https://github.com/planck-repl/planck/tree/shared-structs
 
-This simply adds a new `js/PLANCK_TEST_SHARED_STRUCTS` primitive that does a reinterpret cast on the bytes in an array buffer to the test struct, and prints out its values.
+This simply adds a new `js/PLANCK_TEST_SHARED_STRUCTS` primitive that does a reinterpret cast on the bytes in a passed array buffer to the test struct, and prints out its values.
 
 Then use the [shared structs](https://github.com/mafintosh/shared-structs) library to drive it. To make this easy, it is set up as a Webpack-based foreign lib in the `liquid-xtal` project in this branch: https://github.com/planck-repl/liquid-xtal/tree/shared-structs-foreign-lib
 
