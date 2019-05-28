@@ -57,5 +57,5 @@ then with this `deps.edn`
          :sha "8ef3fc82c805cab22d60b5210d8535aee43a7949"}}}
 ```
 
-you can just fire up `plk` and Planck's support for Git deps, and foreign libs will set up everything and you can then just `(require 'liquid-xtal.core)` and it will exercise the code path above.
+you can just fire up `plk` and support for Git deps and foreign libs will set up everything and you can then just `(require 'liquid-xtal.core)` and it will exercise the code path above.
 
