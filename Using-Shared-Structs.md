@@ -1,5 +1,7 @@
 # What?
 
+This is an experiment supporting a core idea that underpins [[Hybrid ClojureScript Native Libraries]].
+
 With C code like:
 
 ```c
