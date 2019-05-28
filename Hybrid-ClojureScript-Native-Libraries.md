@@ -14,7 +14,8 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 
 - Don't attempt to provide a completely general FFI mechanism with an ability to call arbitrary native C libraries. (This can be a very complex endeavor, and is a non-goal for this project.) Instead provide pragmatic and useful infrastructure covering common, yet simple calling patterns, allowing library authors bind ClojureScript to the embedded C libraries (while hiding any complex considerations within libraries themselves).
 
-- In addition to passing primitives, support passing structs encoded into typed arrays with facilities to arrange for proper host alignment on the ClojureScript / JavaScript side. The idea is that the raw pointer can be used with a "reinterpret" cast in C. The same thing can be done for return values. Perhaps build tooling that facilitates creating proper alignment from C struct source. (See [[Using Shared Structs]].)
+- In addition to passing primitives, support passing structs encoded into typed arrays with facilities to arrange for proper host alignment on the ClojureScript / JavaScript side. The idea is that the raw pointer can be used with a "reinterpret" cast in C. The same thing can be done for return values. 
+  - Perhaps build tooling that facilitates creating proper alignment from C struct source. (See [[Using Shared Structs]].)
 
 - Define sufficiently clear specification and mechanisms so that library authors can independently create hybrid libraries. At the same time, don't be overly prescriptive, thus allowing for innovation in library creation space.
 
