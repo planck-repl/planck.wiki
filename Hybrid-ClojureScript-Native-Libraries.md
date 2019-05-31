@@ -35,3 +35,5 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 - Provide an ability to initialize the embedded native code. Do we pass in a global JavaScripCore context reference during init? This allows the native library to augment the JavaScript runtime with globals, _etc_.
 
 - If embedded native code wants to link to external shared code, does this essentially mean that `LD_LIBRARY_PATH` or somesuch needs to be set up by user prior to launching Planck?
+
+- Do we support a non-standard extension to `deps.cljs` (where instead of `:foreign-libs` we craft up something like `:native-libs`). If we don't, perhaps `native_deps.cljs` that mimics the structure, or if we do, perhaps put the stuff under a namespaced key for now, like `:x-planck/native-libs`.
