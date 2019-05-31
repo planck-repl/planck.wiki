@@ -37,3 +37,5 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 - If embedded native code wants to link to external shared code, does this essentially mean that `LD_LIBRARY_PATH` or somesuch needs to be set up by user prior to launching Planck?
 
 - Do we support a non-standard extension to `deps.cljs` (where instead of `:foreign-libs` we craft up something like `:native-libs`). If we don't, perhaps `native_deps.cljs` that mimics the structure, or if we do, perhaps put the stuff under a namespaced key for now, like `:x-planck/native-libs`.
+
+- The pattern used by Clojure native deps went with something like `linux/x86_64`, but one problem with this is that sometimes a binary depends on the distro (usually, glibc). This is why we have bespoke binaries here https://planck-repl.org/binaries/
