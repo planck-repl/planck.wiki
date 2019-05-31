@@ -30,6 +30,8 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 
 # Open Questions
 
+- Is the bulk of the Planck implementation in a Planck-bundled namespace that depends on Planck primitives? This approach seems to be ideal in that it makes it much easier to debug things or compose different approaches. (For example, things work out great using the primitives that are in the experimental `ffi` branch, composed with things like using `io/resource`.) We'd need a primitive to produce things like what `uname -p|m|i|o` give.
+
 - Assuming embedded native shared object code is simply "on the classpath", it seems that standard OS mechanisms can be used to load that code if on disk, but what if it is embedded as a resource in a JAR. Do we simply copy it out to disk and then load.
   - Experiment has shown that things work great with `io/resource` if the `*.so` is on disk (as a result of GitDeps). Planck is also now getting a native ability to create temporary directories, so perhaps an `io/copy` could be used to put the native dep in a temp dir.
 
