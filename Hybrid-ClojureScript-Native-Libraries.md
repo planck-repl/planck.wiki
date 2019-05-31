@@ -31,6 +31,7 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 # Open Questions
 
 - Assuming embedded native shared object code is simply "on the classpath", it seems that standard OS mechanisms can be used to load that code if on disk, but what if it is embedded as a resource in a JAR. Do we simply copy it out to disk and then load.
+  - Experiment has shown that things work great with `io/resource` if the `*.so` is on disk (as a result of GitDeps). Planck is also now getting a native ability to create temporary directories, so perhaps an `io/copy` could be used to put the native dep in a temp dir.
 
 - Provide an ability to initialize the embedded native code. Do we pass in a global JavaScripCore context reference during init? This allows the native library to augment the JavaScript runtime with globals, _etc_.
 
