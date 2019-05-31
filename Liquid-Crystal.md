@@ -1,6 +1,6 @@
 # Vision
 
-Hybrid ClojureScript Native Libraries
+_Hybrid ClojureScript Native Libraries_
 
 A new ability to author and consume "hybrid" ClojureScript libraries which include native code is introduced, further extending ClojureScript's reach and utility.
 
