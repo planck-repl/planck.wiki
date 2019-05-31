@@ -42,3 +42,5 @@ Library consumers make use of hybrid libraries using the same mechanisms used to
 - Do we support a non-standard extension to `deps.cljs` (where instead of `:foreign-libs` we craft up something like `:native-libs`). If we don't, perhaps `native_deps.cljs` that mimics the structure, or if we do, perhaps put the stuff under a namespaced key for now, like `:x-planck/native-libs`.
 
 - The pattern used by Clojure native deps went with something like `linux/x86_64`, but one problem with this is that sometimes a binary depends on the distro (usually, glibc). This is why we have bespoke binaries here https://planck-repl.org/binaries/
+
+- Do we just look for `JSValueGetType(ctx, args[0]) == kJSTypeObject` and somehow detect that an argument is a typed array and then get the `void*` bytes pointer and pass it into the native call. (This is perhaps how we could marshal structs, by simply assuming that all typed arrays are meant to be passed in in this fashion? This might paint us into a corner if we wanted to have an argument be, say an array of integers.)
