@@ -12,3 +12,5 @@ module.exports = {
   }
 }
 ```
+
+`yarn add paredit.js`
