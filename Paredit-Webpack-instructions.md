@@ -14,3 +14,10 @@ module.exports = {
 ```
 
 `yarn add paredit.js`
+
+`src/js/index.js`:
+
+```javascript
+import paredit from 'paredit.js';
+window.paredit = paredit;
+```
