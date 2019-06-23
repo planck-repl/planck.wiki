@@ -23,6 +23,12 @@ sudo pacman -S webkit2gtk libzip zlib
 sudo yum install webkitgtk3-devel libzip-devel libcurl-devel
 ```
 
+## openSuse Tumbleweed
+
+```
+sudo zypper in webkit2gtk3-devel libzip-devel libcurl-devel
+```
+
 ## Debian 8 
 
 ```
