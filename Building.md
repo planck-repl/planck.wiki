@@ -41,6 +41,12 @@ sudo apt-get install libjavascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4
 sudo apt-get install libjavascriptcoregtk-4.0 libglib2.0-dev libzip-dev libcurl4-gnutls-dev libicu-dev
 ```
 
+## Fedora 32
+
+```
+sudo dnf install webkit2gtk3-devel libzip-devel libcurl-devel libicu-devel
+```
+
 ## macOS
 
 ```
