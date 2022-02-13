@@ -8,6 +8,13 @@
 # Releasing
 
 - Make pre-release & tag in GitHub
+
+## Homebrew
+
+- Do `brew bump-formula-pr`.
+
+Or old instructions:
+
 - Update Homebrew formula version & hash in `Formula/planck.rb`
   - `curl -L https://github.com/planck-repl/planck/archive/2.xx.0.tar.gz > file.dat`
   - `shasum -a 256 file.dat`
@@ -15,6 +22,9 @@
   - Commit name is `planck 2.`_x_.`0` and so is PR name
 - Submit PR
 
+## Linux
+Instructions in `ubuntu-ppa` repo.
+ 
 # cljdoc
 
 - Update the top-level `project.clj` with the release version number.
