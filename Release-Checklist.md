@@ -11,7 +11,16 @@
 
 ## Homebrew
 
-- Do `brew bump-formula-pr`. Example, run from arbitrary directory:
+- Do `brew bump-formula-pr`. 
+
+
+First, in GitHub make a Personal Access Token with Workflow scope and set it
+
+```
+export HOMEBREW_GITHUB_API_TOKEN=xxxxx
+```
+
+Then run from arbitrary directory:
 
 ```
 brew bump-formula-pr --url https://github.com/planck-repl/planck/archive/2.27.0.tar.gz planck
