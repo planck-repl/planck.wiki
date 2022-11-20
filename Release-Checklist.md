@@ -11,7 +11,7 @@
 
 ## Homebrew
 
-- Do `brew bump-formula-pr`. Example:
+- Do `brew bump-formula-pr`. Example, run from arbitrary directory:
 
 ```
 brew bump-formula-pr --url https://github.com/planck-repl/planck/archive/refs/tags/2.27.0.tar.gz planck
