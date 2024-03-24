@@ -1,5 +1,7 @@
 # Preparing for Release
 
+First ensure that updated build cache is uploaded to planck-repl.org server.
+
 - Update version in `planck-c/globals.h`
 - Update date (and potentially copyright date) in `planck-man/planck.1`
 - Update `CHANGELOG.md`
