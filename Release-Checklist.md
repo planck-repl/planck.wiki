@@ -13,8 +13,9 @@
 
 - Do `brew bump-formula-pr`. 
 
+First, do `brew update`.
 
-First, in GitHub make a Personal Access Token with Workflow scope and set it
+Then, in GitHub make a Personal Access Token with Workflow scope and set it
 
 ```
 export HOMEBREW_GITHUB_API_TOKEN=xxxxx
