@@ -36,7 +36,7 @@ If this results in a conflict like
 >>>>>>> master
 ```
 
-then remove the `revision` line. (The `revision` line is used when making changes that need to trigger a rebuild of the package without changing the software version.)
+then remove the `revision` line. (The `revision` line is used when making changes that need to trigger a rebuild of the package without changing the software version.) Note that this cannot be done via a merge, but needs to be a force-push change.
 
 ## Linux
 Instructions in `ubuntu-ppa` repo.
