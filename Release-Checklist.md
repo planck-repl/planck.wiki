@@ -11,7 +11,7 @@
 
 ## Homebrew
 
-- Do `brew bump-formula-pr`. 
+- Do `brew bump-formula-pr`: 
 
 First, do `brew update`.
 
