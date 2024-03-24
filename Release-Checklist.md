@@ -23,7 +23,7 @@ export HOMEBREW_GITHUB_API_TOKEN=xxxxx
 Then run from arbitrary directory:
 
 ```
-brew bump-formula-pr --url https://github.com/planck-repl/planck/archive/2.27.0.tar.gz planck
+brew bump-formula-pr --url=https://github.com/planck-repl/planck/archive/refs/tags/2.28.0.tar.gz planck
 ```
 
 Or old instructions:
